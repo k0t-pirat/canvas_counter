@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Canvas counter example</title>
+	<style>
+		#canvas {
+			background-color: gainsboro;
+		}
+		.standard-label {
+			display: block;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<p>Here is the canvas:</p>
+		<canvas id="canvas" width="1000" height="450"></canvas>
+		<label id="setNumberLabel" class="standard-label">
+			<span>Enter your value:</span>
+			<input id="setNumber" type="number">
+		</label>
+		<label id="setIndicatorsAmountLabel" class="standard-label">
+			<span>Enter amount of indicators:</span>
+			<input id="setIndicatorsAmount" type="number" data-indicators-amount="3">
+		</label>
+		<label id="" class="standard-label">
+			<span>Enter base size of indicators:</span>
+			<input id="setIndicatorBaseSize" type="number" data-base-size="24">
+		</label>
+	</div>
+	<script src="canvas.js"></script>
+	<script src="event.js"></script>
+</body>
+</html>
